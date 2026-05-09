@@ -1,0 +1,38 @@
+﻿@model IEnumerable<LFTV.Application.DTOs.EmissionDto>
+
+@{
+    ViewData["Title"] = "Émissions";
+}
+
+<h1>Émissions</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Ajouter une émission</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Nom</th>
+            <th>Type</th>
+            <th>Lien de l'épisode</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Nom</td>
+                <td>@item.Type</td>
+                <td>
+                    <a href="@item.LienEpisode" target="_blank">@item.LienEpisode</a>
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning">Modifier</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Supprimer</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

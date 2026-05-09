@@ -1,0 +1,38 @@
+# Fichiers temporaires
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.aps
+*.ilk
+*.log
+*.vspscc
+*.vssscc
+*.suo
+*.cache
+*.dll.config
+*.tmp
+*.orig
+*.scc
+
+# Dossiers de build
+build/
+dist/
+
+# Fichiers de configuration sensibles
+appsettings.json
+*.config
+
+# Logs
+*.log
+logs/
+
+# Dossiers de test
+test/
+tests/
+
+# Fichiers de Visual Studio
+.vs/
+.vscode/

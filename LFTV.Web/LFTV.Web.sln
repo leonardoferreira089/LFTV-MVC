@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LFTV.Web", "LFTV.Web.csproj", "{0E4A8351-825B-4460-A317-92B1CDC24D19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LFTV.Domain", "..\LFTV.Domain\LFTV.Domain.csproj", "{C15A14C3-5C7D-48D2-BC62-56E20BA3C09B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LFTV.Application", "..\LFTV.Application\LFTV.Application.csproj", "{3CECA19E-BF40-4A69-9382-2C686292964E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LFTV.Infrastructure", "..\LFTV.Infrastructure\LFTV.Infrastructure.csproj", "{1E09CFC6-F3C1-4F86-B7E5-ACB23087A967}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E4A8351-825B-4460-A317-92B1CDC24D19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E4A8351-825B-4460-A317-92B1CDC24D19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E4A8351-825B-4460-A317-92B1CDC24D19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E4A8351-825B-4460-A317-92B1CDC24D19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C15A14C3-5C7D-48D2-BC62-56E20BA3C09B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C15A14C3-5C7D-48D2-BC62-56E20BA3C09B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C15A14C3-5C7D-48D2-BC62-56E20BA3C09B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C15A14C3-5C7D-48D2-BC62-56E20BA3C09B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CECA19E-BF40-4A69-9382-2C686292964E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CECA19E-BF40-4A69-9382-2C686292964E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CECA19E-BF40-4A69-9382-2C686292964E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CECA19E-BF40-4A69-9382-2C686292964E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E09CFC6-F3C1-4F86-B7E5-ACB23087A967}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E09CFC6-F3C1-4F86-B7E5-ACB23087A967}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E09CFC6-F3C1-4F86-B7E5-ACB23087A967}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E09CFC6-F3C1-4F86-B7E5-ACB23087A967}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
